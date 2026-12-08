@@ -1,4 +1,4 @@
-a = 2
-b = 4
-res = a+b
-print(res)
+num1 = int (input ("Enter number 1"))
+num2 = int (input ("Enter number 2"))
+sum = num1 + num2
+print(sum)
