@@ -1,4 +1,3 @@
-num1 = int (input ("Enter number 1"))
-num2 = int (input ("Enter number 2"))
-sum = num1 + num2
-print(sum)
+first_name = (input ("enter the firsrt name "))
+second_name = (input ("enetr the second name "))
+print (first_name + second_name )
