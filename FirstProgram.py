@@ -1,3 +1,5 @@
-print ("Maths")
-print (2 + 4)
-print (2 * 2)
+age = 6
+if age >=18:
+    print ("adult")
+else:
+    print ("not adult")
