@@ -1,3 +1,3 @@
-first_name = (input ("enter the firsrt name "))
-second_name = (input ("enetr the second name "))
-print (first_name + second_name )
+print ("Maths")
+print (2 + 4)
+print (2 * 2)
